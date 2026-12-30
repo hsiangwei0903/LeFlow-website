@@ -1,7 +1,7 @@
 # LeFlow project page
 
 Project page for **LeFlow: Fast Planning with LeWorldModel via Flow Matching**
-([arXiv](https://arxiv.org/abs/2608.24855v2) · [code](https://github.com/hsiangwei0903/LeFlow)).
+([arXiv](https://arxiv.org/abs/2608.24855) · [code](https://github.com/hsiangwei0903/LeFlow)).
 
 Hsiang-Wei Huang, Jianxu Shangguan, Junbin Lu, Huayu Wang, Yuanjun Chai, and Jenq-Neng Hwang.
 
